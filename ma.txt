@@ -1,0 +1,107 @@
+//嗷呜 http://www.嗷呜.cc/tv
+
+{
+"spider": "./TVBox/489389.png;md5;3e4d620625267af60d6c19f03c953a74",
+"danmaku": "http://127.0.0.1:2525/danmu?name={name}&epid={episode}",
+"wallpaper": "./W-.png",
+
+"sites": [
+{"name": "豆瓣｜推荐","key": "Douban","type": 3,"api": "csp_DoubanAmns","indexs": 1,"searchable": 0,"quickSearch": 0,"changeable": 0,"ext": "Douban"},
+{"name": "我的哔哩","key": "BiliHeji","type": 3,"api": "csp_BiliAmns","searchable": 1,"quickSearch": 1,"changeable": 0,"ext": {"home": "1","json": "https://file.icve.com.cn/file_doc/299/797/4AFC77E563EDEDB37F18BA6458610E16.aowu","cookie": ""},"style": {"type": "rect","ratio": 1.433}},
+{"key": "直播订阅","name": "直播｜订阅","type":3,"searchable":0,"api":"./TVBox/lib/live2vod.js","style": {"type": "rect","ratio": 1.433},"ext":"./feimaolive.json"},
+{"name": "配置中心","key": "MyConfig","type": 3,"api": "csp_AAConfigAmns","searchable": 0,"quickSearch": 0,"changeable": 0},
+{"name": "资源中心","key": "MyAll","type": 3,"api": "csp_MyAllAmns","searchable": 0,"quickSearch": 0,"changeable": 0},
+
+//APP
+{"name": "师兄","key": "AppV7Dsx","type": 3,"api": "csp_AppV7Amns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "AppV7Dsx"},
+{"name": "浮舟","key": "AppV7Fz","type": 3,"api": "csp_AppV7Amns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "AppV7Fz"},
+{"name": "星野","key": "AppV7Xy","type": 3,"api": "csp_AppV7Amns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "AppV7Xy"},
+{"name": "织锦","key": "AppV7Zjdr","type": 3,"api": "csp_AppV7Amns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "AppV7Zjdr"},
+{"name": "玄珠","key": "AppV7Xyz","type": 3,"api": "csp_AppV7Amns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "AppV7Xyz"},
+{"name": "衔梦","key": "AppV7Xnm","type": 3,"api": "csp_AppV7Amns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "AppV7Xnm"},
+{"name": "鸣泉｜4K","key": "AppV7Mtq","type": 3,"api": "csp_AppV7Amns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "AppV7Mtq"},
+{"name": "琳琅","key": "AppV7Llq","type": 3,"api": "csp_AppV7Amns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "AppV7Llq"},
+{"name": "衔石","key": "AppV7Xsz","type": 3,"api": "csp_AppV7Amns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "AppV7Xsz"},
+{"name": "星海","key": "AppV7Xhr","type": 3,"api": "csp_AppV7Amns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "AppV7Xhr"},
+
+//快速
+{"name": "热播","key": "Rbys","type": 3,"api": "csp_RbysAmns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "Rbys"},
+{"name": "橘汁","key": "AppPtbJuzhi","type": 3,"api": "csp_AppPtbAmns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "Juzhi"},
+{"name": "雪梨","key": "AppPtbXpguo","type": 3,"api": "csp_AppPtbAmns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "Xpguo"},
+{"name": "梦栖｜4K","key": "AppMq","type": 3,"api": "csp_AppMqAmns","searchable": 1,"quickSearch": 1,"changeable": 1},
+{"name": "杜北","key": "Dubk","type": 3,"api": "csp_DubkAmns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "Dubk"},
+{"key": "咕噜","name": "咕噜","type": 3,"api": "http://150.158.52.248/tgyg/py/咕噜1080p.py"},
+{"key": "初见影视","name": "初见影视","type": 3,"api": "http://150.158.52.248/tgyg/py/初见影视.py"},
+
+//秒播
+{"name": "韩剧","key": "Hxq","type": 3,"api": "csp_HxqAmns","searchable": 1,"quickSearch": 1,"changeable": 1},
+{"name": "瓜子","key": "Guazi","type": 3,"api": "csp_GuaziAmns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "Guazi"},
+{"name": "金牌","key": "JinPai","type": 3,"api": "csp_JinPaiAmns","searchable": 1,"quickSearch": 1,"changeable": 1},
+{"name": "厂长","key": "Czzy","type": 3,"api": "csp_CzzyAmns","searchable": 1,"quickSearch": 1,"changeable": 0,"ext": "Czzy"},
+{"name": "秋天","key": "NewGrV2","type": 3,"api": "csp_NewGrV2Amns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "NewGrV2"},
+
+//网盘
+//{"name": "虎斑｜网盘","key": "hbWobg","type": 3,"api": "csp_WobgAmns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "hbWobg"},
+//{"name": "玩偶｜网盘","key": "woWogg","type": 3,"api": "csp_WoggAmns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "woWogg"},
+//{"name": "木偶｜网盘","key": "moWobg","type": 3,"api": "csp_WobgAmns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "moWobg"},
+//{"name": "花卷｜网盘","key": "PanHj","type": 3,"api": "csp_PanHjAmns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "PanHj"},
+//{"name": "闪电｜网盘","key": "yxWobg","type": 3,"api": "csp_WobgAmns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "yxWobg"},
+
+//音乐
+{"name": "橙子｜音乐","key": "Czyy","type": 3,"api": "csp_CzyyAmns","searchable": 1,"quickSearch": 1,"changeable": 0},
+{"name": "酷狗｜音乐","key": "KuGou","type": 3,"api": "csp_KuGouAmns","searchable": 1,"quickSearch": 1,"changeable": 1,"genre": "music"},
+{"name": "酷听｜音乐","key": "Kuwo","type": 3,"api": "csp_KuwoAmns","searchable": 1,"quickSearch": 1,"changeable": 1,"genre": "music"},
+
+//动漫
+{"name": "魔都｜动漫","key": "DMmodu","type": 3,"api": "csp_DMmoduAmns","searchable": 1,"quickSearch": 1,"changeable": 0},
+{"name": "牛来｜动漫","key": "DMox","type": 3,"api": "csp_DMoxAmns","searchable": 0,"quickSearch": 1,"changeable": 0},
+{"name": "番薯｜动漫","key": "DMfans","type": 3,"api": "csp_DMfansAmns","searchable": 0,"quickSearch": 1,"changeable": 0},
+{"name": "青云｜动漫","key": "DMqingk","type": 3,"api": "csp_DMqingkAmns","searchable": 0,"quickSearch": 1,"changeable": 0},
+
+//短剧
+{"name": "盒马｜短剧","key": "Hema","type": 3,"api": "csp_HemaAmns","searchable": 1,"quickSearch": 1,"changeable": 0,"genre": "shortdrama"},
+{"name": "围观｜短剧","key": "Wgdj","type": 3,"api": "csp_WgdjAmns","searchable": 0,"quickSearch": 1,"changeable": 0,"genre": "shortdrama"},
+{"name": "星星｜短剧","key": "Xydj","type": 3,"api": "csp_XydjAmns","searchable": 0,"quickSearch": 1,"changeable": 0,"genre": "shortdrama"},
+{"name": "喵喵｜短剧","key": "Qmdj","type": 3,"api": "csp_QmdjAmns","searchable": 0,"quickSearch": 1,"changeable": 0,"genre": "shortdrama"},
+{"name": "豪堪｜短剧","key": "HHkk","type": 3,"api": "csp_HHkkAmns","searchable": 0,"quickSearch": 1,"changeable": 0,"genre": "shortdrama"},
+{"name": "拜拜｜短剧","key": "Bddj","type": 3,"api": "csp_BddjAmns","searchable": 0,"quickSearch": 1,"changeable": 0,"genre": "shortdrama"},
+
+//哔哩
+{"name": "歌曲｜Bili","key": "BiliGequ","type": 3,"api": "csp_BiliAmns","searchable": 0,"quickSearch": 0,"changeable": 0,"ext": {"json": "https://cdn.waimaimingtang.com/file/images/bwc/20260527100843-9aefe070b5.aowu","cookie": ""},"style": {"type": "rect","ratio": 1.433}},
+{"name": "戏曲｜Bili","key": "BiliXiqu","type": 3,"api": "csp_BiliAmns","searchable": 0,"quickSearch": 0,"changeable": 0,"ext": {"json": "https://cdn.waimaimingtang.com/file/images/bwc/20260527100913-7601517540.aowu","cookie": ""},"style": {"type": "rect","ratio": 1.433}},
+{"name": "少儿｜教育","key": "BiliSer","type": 3,"api": "csp_BiliAmns","searchable": 0,"quickSearch": 0,"changeable": 0,"ext": {"json": "https://nos.netease.com/youdata-netease/public-utilUpload-7y79ukN4TsLcdydmg5TFRj.gz","cookie": ""},"style": {"type": "rect","ratio": 1.433}},
+{"name": "小学｜教育","key": "BiliXxue","type": 3,"api": "csp_BiliAmns","searchable": 0,"quickSearch": 0,"changeable": 0,"ext": {"json": "https://nos.netease.com/youdata-netease/public-utilUpload-4VMpA5z1erwuRYyDVSkc9T.gz","cookie": ""},"style": {"type": "rect","ratio": 1.433}},
+{"name": "初中｜教育","key": "BiliCzong","type": 3,"api": "csp_BiliAmns","searchable": 0,"quickSearch": 0,"changeable": 0,"ext": {"json": "https://file.icve.com.cn/file_doc/281/941/466EB55404EAB8AD6EC37A5F73444B27.aowu","cookie": ""},"style": {"type": "rect","ratio": 1.433}},
+{"name": "高中｜教育","key": "BiliGzong","type": 3,"api": "csp_BiliAmns","searchable": 0,"quickSearch": 0,"changeable": 0,"ext": {"json": "https://nos.netease.com/youdata-netease/public-utilUpload-vsfDQmE86Ei5LCTWJ2X6Nv.gz","cookie": ""},"style": {"type": "rect","ratio": 1.433}},
+
+{"name": "推送｜播放","key": "push_agent","type": 3,"api": "csp_PushAmns","searchable": 0,"quickSearch": 0,"changeable": 0}
+],
+
+"lives": [
+//{"name": "电视直播","type": 0,"playerType": 2,"url": "./tv.m3u","ua": "bingcha/1.1 (mianfeifenxiang) "},
+{"name": "电视直播","type": 0,"playerType": 2,"url": "./tv.txt","ua": "bingcha/1.1 (mianfeifenxiang) ","epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"},
+{"name": "虎牙一起看","type": 0,"url": "https://sub.ottiptv.cc/huyayqk.m3u","playerType": 2,"timeout": 10,"ua": "okHttp/Mod-1.5.0.0"},
+{"name": "斗鱼一起看","type": 0,"url": "https://sub.ottiptv.cc/douyuyqk.m3u","playerType": 2,"timeout": 10,"ua": "okHttp/Mod-1.5.0.0"},
+{"name": "B站直播","type": 0,"url": "https://sub.ottiptv.cc/bililive.m3u","playerType": 2,"timeout": 10,"ua": "okHttp/Mod-1.5.0.0"},
+{"name": "YY轮播","type": 0,"url": "https://sub.ottiptv.cc/yylunbo.m3u","playerType": 2,"timeout": 10,"ua": "okHttp/Mod-1.5.0.0"}
+],
+
+"parses": [
+{"name": "嗷呜","type": 0,"url": "https://free.maccms.xyz?url="},
+{"name": "真帅","type": 0,"url": "https://jx.77flv.cc/?url="}
+],
+
+"doh": [
+{"name": "阿里","url": "https://dns.alidns.com/dns-query","ips": ["223.5.5.5","223.6.6.6","2400:3200::1"]},
+{"name": "腾讯","url": "https://doh.pub/dns-query","ips": ["119.29.29.29","119.28.28.28","2402:4e00::"]},
+{"name": "360","url": "https://doh.360.cn/dns-query","ips": ["101.226.4.6","218.30.118.6"]},
+{"name": "Cloudflare","url": "https://cloudflare-dns.com/dns-query","ips": ["1.1.1.1","1.0.0.1","2606:4700:4700::1111","2606:4700:4700::1001"]},
+{"name": "Google","url": "https://dns.google/dns-query","ips": ["8.8.8.8","8.8.4.4"]}
+],
+
+"rules": [
+{"name": "cl","hosts": ["magnet"],"regex": ["最 新","直 播","更 新"]},
+{"name": "火山嗅探","hosts": ["huoshan.com"],"regex": ["item_id="]},
+{"name": "抖音嗅探","hosts": ["douyin.com"],"regex": ["is_play_url="]}
+]
+}
