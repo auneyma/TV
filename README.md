@@ -2,8 +2,7 @@
 
 
 项目同步 GitHub，Gitee仓库，Serv00服务器
-
-https://auneyma.serv00.net/ma.txt
+https://auneyma.serv00.net/ma.txt 
 https://raw.giteeusercontent.com/auney/tv/raw/main/ma.txt
 https://raw.githubusercontent.com/auneyma/tv/main/ma.txt
 https://cdn.jsdelivr.net/gh/auneyma/tv@main/ma.txt
