@@ -5,3 +5,4 @@ https://g.33445500.xyz/https://raw.githubusercontent.com/auneyma/tv/main/ma.txt
 https://jsdelivr.pai233.top/gh/auneyma/tv@main/ma.txt
 https://github.tbap.top/raw.githubusercontent.com/auneyma/tv/main/ma.txt
 https://gh.dpik.top/raw.githubusercontent.com/auneyma/tv/main/ma.txt
+https://raw.giteeusercontent.com/auney/tv/raw/master/ma.txt
